@@ -1,0 +1,70 @@
+{
+  "id": "mobile-phone",
+  "title": "Mobile phone",
+  "warning": "Do not unlock, browse, switch on or switch off the phone. Any interaction can change data, and if the phone connects to a network it could be remotely wiped.",
+  "steps": [
+    {
+      "id": 1,
+      "title": "Make the scene safe",
+      "instruction": "Check the area is safe before approaching. Wear gloves and handle the phone by its edges only.",
+      "reason": "Protects you and preserves fingerprints or DNA that may be on the phone.",
+      "source": "INTERPOL (2021)"
+    },
+    {
+      "id": 2,
+      "title": "Photograph the phone in place",
+      "instruction": "Before touching it, photograph the phone where it was found, including the screen if it is lit and anything connected to it.",
+      "reason": "Records the scene exactly as found and starts the audit trail.",
+      "source": "ACPO Principle 3"
+    },
+    {
+      "id": 3,
+      "title": "Check if it is on or off",
+      "instruction": "Look for a lit screen, notifications or sounds without pressing any buttons. Record whether the phone is on, off or unknown.",
+      "reason": "A phone that is on must be handled differently from one that is off.",
+      "source": "INTERPOL (2021)"
+    },
+    {
+      "id": 4,
+      "title": "Leave the power state as found",
+      "instruction": "If the phone is off, leave it off. If it is on, leave it on and do not press any buttons.",
+      "reason": "Switching it off may lock the phone behind encryption; switching it on changes data.",
+      "source": "ACPO Principle 1"
+    },
+    {
+      "id": 5,
+      "title": "Isolate it from networks",
+      "instruction": "If the phone is on, place it in a Faraday bag straight away. If available, connect it to a power bank inside the bag.",
+      "reason": "Stops incoming calls, messages and remote wipe commands from changing the evidence. Isolation drains the battery faster.",
+      "source": "INTERPOL (2021)"
+    },
+    {
+      "id": 6,
+      "title": "Record the phone's details",
+      "instruction": "Note the make, model, colour, any visible damage, and the time and place it was found. If the owner offers the PIN or pattern, write it down but do not use it.",
+      "reason": "Creates an accurate description for the evidence record and later examination.",
+      "source": "ACPO Principle 3"
+    },
+    {
+      "id": 7,
+      "title": "Collect related items",
+      "instruction": "Seize the phone's charger, cables, SIM card packaging and any notes that may contain passcodes.",
+      "reason": "Examiners need the charger to keep the phone powered, and notes may help access it lawfully.",
+      "source": "INTERPOL (2021)"
+    },
+    {
+      "id": 8,
+      "title": "Package, seal and label",
+      "instruction": "Keep the phone in its Faraday bag, then seal it in an evidence bag. Label it with the exhibit number, your name, the date and time.",
+      "reason": "Prevents tampering and lets the item be identified at every later stage.",
+      "source": "ACPO Principle 3"
+    },
+    {
+      "id": 9,
+      "title": "Start the chain of custody",
+      "instruction": "Record the seizure in the chain of custody log, including who has the phone and when it is handed over.",
+      "reason": "Shows the evidence has been accounted for from the scene to court.",
+      "source": "ACPO Principle 3"
+    }
+  ]
+}
