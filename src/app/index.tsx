@@ -11,7 +11,12 @@ export default function Index() {
 
       {/* Make one button for every procedure in the list */}
       {procedures.map((procedure) => (
-        <Link key={procedure.id} href={`/procedure/${procedure.id}`} asChild>
+        <Link
+          key={procedure.id}
+          // Go to the procedure screen, filling in [id] with this device's id
+          href={{ pathname: '/procedure/[id]', params: { id: procedure.id } }}
+          asChild
+        >
           <Pressable style={styles.button}>
             <Text style={styles.buttonText}>{procedure.title}</Text>
           </Pressable>
