@@ -1,0 +1,77 @@
+{
+  "id": "laptop",
+  "title": "Laptop",
+  "warning": "If the laptop is on, do not shut it down, close the lid or browse files. Turning it off can permanently lose data held in memory, such as encryption keys and running programs. Get specialist advice first.",
+  "steps": [
+    {
+      "id": 1,
+      "title": "Make the scene safe",
+      "instruction": "Check the area is safe. Wear gloves and stop anyone else from touching the laptop.",
+      "reason": "Protects you and the evidence, including fingerprints or DNA on the keyboard.",
+      "source": "INTERPOL (2021)"
+    },
+    {
+      "id": 2,
+      "title": "Photograph the laptop and screen",
+      "instruction": "Photograph the laptop where it was found, the screen if it is on, and every cable and device connected to it.",
+      "reason": "Records what was running and how it was set up before anything changes.",
+      "source": "ACPO Principle 3"
+    },
+    {
+      "id": 3,
+      "title": "Check if it is on, off or asleep",
+      "instruction": "Look for a lit screen, power lights or fan noise without touching the keyboard or trackpad. Record what you see.",
+      "reason": "A laptop that is on or asleep may hold data that is lost when it powers off.",
+      "source": "INTERPOL (2021)"
+    },
+    {
+      "id": 4,
+      "title": "If it is off, leave it off",
+      "instruction": "Do not open the lid or press any keys, as this can switch some laptops on.",
+      "reason": "Switching it on changes data on the device.",
+      "source": "ACPO Principle 1"
+    },
+    {
+      "id": 5,
+      "title": "If it is on, get specialist advice",
+      "instruction": "Do not shut down, close the lid or use the laptop. Contact a digital forensics specialist and follow your organisation's policy.",
+      "reason": "Live data such as open files and encryption keys can only be captured by a trained person.",
+      "source": "ACPO Principle 2"
+    },
+    {
+      "id": 6,
+      "title": "Label and disconnect cables",
+      "instruction": "Once it is safe to move the laptop, label each cable and the port it was in, then disconnect them.",
+      "reason": "Allows the setup to be rebuilt later exactly as found.",
+      "source": "ACPO Principle 3"
+    },
+    {
+      "id": 7,
+      "title": "Record its details",
+      "instruction": "Note the make, model, serial number, any damage, and the time and place it was found.",
+      "reason": "Creates an accurate description for the evidence record.",
+      "source": "ACPO Principle 3"
+    },
+    {
+      "id": 8,
+      "title": "Collect related items",
+      "instruction": "Seize the charger and any nearby storage devices, notes or passwords.",
+      "reason": "The charger keeps it powered for examination, and notes may help access it lawfully.",
+      "source": "INTERPOL (2021)"
+    },
+    {
+      "id": 9,
+      "title": "Package, seal and label",
+      "instruction": "Package the laptop in a suitable sealed evidence bag or box. Label it with the exhibit number, your name, the date and time.",
+      "reason": "Prevents tampering and lets the item be identified at every later stage.",
+      "source": "ACPO Principle 3"
+    },
+    {
+      "id": 10,
+      "title": "Start the chain of custody",
+      "instruction": "Record the seizure in the chain of custody log, including who has the laptop and when it is handed over.",
+      "reason": "Shows the evidence has been accounted for from the scene to court.",
+      "source": "ACPO Principle 3"
+    }
+  ]
+}
