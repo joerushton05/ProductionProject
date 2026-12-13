@@ -7,3 +7,4 @@ import laptop from './laptop.json';
 
 // The ": Procedure[]" makes TypeScript check every file matches the Procedure type.
 export const procedures: Procedure[] = [mobilePhone, usbStick, laptop];
+
