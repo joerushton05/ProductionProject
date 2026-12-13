@@ -1,0 +1,56 @@
+{
+  "id": "usb-stick",
+  "title": "USB stick",
+  "warning": "Never plug the USB stick into a computer to see what is on it. Doing so changes data on the stick and could run malicious software.",
+  "steps": [
+    {
+      "id": 1,
+      "title": "Make the scene safe",
+      "instruction": "Check the area is safe. Wear gloves and handle the USB stick by its edges.",
+      "reason": "Protects you and preserves fingerprints or DNA on the stick.",
+      "source": "INTERPOL (2021)"
+    },
+    {
+      "id": 2,
+      "title": "Photograph it in place",
+      "instruction": "Photograph the USB stick where it was found, including anything it is plugged into.",
+      "reason": "Records the scene as found and starts the audit trail.",
+      "source": "ACPO Principle 3"
+    },
+    {
+      "id": 3,
+      "title": "Check if it is connected",
+      "instruction": "If the stick is plugged into a computer that is switched on, do not remove it. Follow the laptop or computer procedure and get specialist advice.",
+      "reason": "Removing it from a running computer could lose data or corrupt files being written.",
+      "source": "ACPO Principle 2"
+    },
+    {
+      "id": 4,
+      "title": "Record its details",
+      "instruction": "Note the make, colour, capacity if printed, any markings or labels, and the time and place it was found.",
+      "reason": "Many USB sticks look alike, so a detailed description identifies this exhibit.",
+      "source": "ACPO Principle 3"
+    },
+    {
+      "id": 5,
+      "title": "Package it in an anti-static bag",
+      "instruction": "Place the stick in an anti-static bag, then seal it in an evidence bag.",
+      "reason": "Static electricity can damage the stick's memory.",
+      "source": "INTERPOL (2021)"
+    },
+    {
+      "id": 6,
+      "title": "Label the exhibit",
+      "instruction": "Label the bag with the exhibit number, your name, the date and time.",
+      "reason": "Lets the item be identified and traced at every later stage.",
+      "source": "ACPO Principle 3"
+    },
+    {
+      "id": 7,
+      "title": "Start the chain of custody",
+      "instruction": "Record the seizure in the chain of custody log, including who has the stick and when it is handed over.",
+      "reason": "Shows the evidence has been accounted for from the scene to court.",
+      "source": "ACPO Principle 3"
+    }
+  ]
+}
